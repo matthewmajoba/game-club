@@ -14,3 +14,7 @@ and chats in an old-school chat room.
 Secrets live only in `.env.local` and `member-codes.txt`, which are never committed.
 
 To run it locally: `python -m http.server 8000` in this folder, then open http://localhost:8000.
+
+## License
+
+All rights reserved. You may view this project and run it locally for personal review, but it may not be used commercially, copied into other work or redistributed without my written permission. See [LICENSE](LICENSE).
